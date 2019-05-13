@@ -16,11 +16,14 @@
 
 <br>
 
-### この講習でできるようになること
+### 目次(この講習でできるようになること)
 
-- Gitを使ってファイルの変更を記録し，確認する
-- ファイルの変更を元に戻す
-- 枝分かれした作業を1本に統合する
+- [Gitを使ってファイルの変更を記録し，確認する](https://github.com/ube-k-cclub/git-learning/wiki/Level1)
+- [ファイルの変更を元に戻す](https://github.com/ube-k-cclub/git-learning/wiki/Level2)
+- [枝分かれした作業を1本に統合する](https://github.com/ube-k-cclub/git-learning/wiki/Level3)
+- [GitHubで自分のコードを公開する](https://github.com/ube-k-cclub/git-learning/wiki/Level4)
+- [同じリポジトリを複数人で編集する](https://github.com/ube-k-cclub/git-learning/wiki/Level5)
+- [チーム開発でGitのトラブルを起こさない](https://github.com/ube-k-cclub/git-learning/wiki/Level6)
 
 <br>
 
